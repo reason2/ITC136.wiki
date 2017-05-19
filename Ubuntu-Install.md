@@ -1,4 +1,4 @@
-![](https://github.com/quanh206/ITC-136/blob/master/VM%204.PNG)
+![](ITC-136/VM 2.PNG)![](https://github.com/quanh206/ITC-136/blob/master/VM%204.PNG)
 ![](https://github.com/quanh206/ITC-136/blob/master/VM%203.PNG)
 This documents how to install Ubuntu on a VM.
 
